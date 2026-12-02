@@ -1,0 +1,56 @@
+:root {
+  --brand-navy: #102a43;
+  --brand-blue: #2563eb;
+  --brand-cyan: #06b6d4;
+  --brand-light: #f1f7fb;
+}
+body {
+  color: var(--brand-navy);
+}
+
+.navbar {
+  background-color: var(--brand-navy);
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: white;
+}
+
+footer {
+  background-color: var(--brand-navy);
+  color: white;
+}
+
+footer a {
+  color: white;
+}
+
+.btn-primary {
+  background-color: var(--brand-blue);
+  border-color: var(--brand-blue);
+}
+
+.btn-primary:hover {
+  background-color: var(--brand-navy);
+  border-color: var(--brand-navy);
+}
+
+section {
+  scroll-margin-top: 70px;
+}
+
+.product-card {
+  border: 1px solid #e2eaf0;
+  border-radius: 12px;
+  overflow: hidden;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.product-image {
+  height: 190px;
+  object-fit: contain;
+  background-color: #f8fafc;
+}
